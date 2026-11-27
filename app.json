@@ -1,0 +1,26 @@
+{
+  "id": "apache-answer",
+  "recipe": "answer-v1",
+  "version": "2.0.3.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-apache-answer#readme",
+  "official": "https://github.com/apache/answer",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Apache Answer",
+      "auth": "Apache Software Foundation and contributors",
+      "descript": "Create a searchable question-and-answer site for a team or a community.",
+      "important": "Complete the first-run wizard on a trusted network and create a unique administrator password before sharing access.",
+      "release_note": "Initial TOS package for Apache Answer 2.0.3."
+    },
+    "zh-cn": {
+      "name": "Apache Answer",
+      "auth": "Apache 软件基金会及贡献者",
+      "descript": "为团队或社区搭建可搜索的问答站点。",
+      "important": "请在可信网络完成首装向导，设置独立的管理员密码后再开放访问。",
+      "release_note": "Apache Answer 2.0.3 的首个 TOS 安装包。"
+    }
+  }
+}
